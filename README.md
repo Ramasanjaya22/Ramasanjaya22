@@ -20,6 +20,12 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://recompstore.com/dev/ramasanjaya22">
+    <img src="https://recompstore.com/assets/press/verified-dark.svg" alt="Verified developer on RecompStore" />
+  </a>
+</p>
+
 ---
 
 ## <img src="https://img.icons8.com/ios-filled/16/111111/user-male-circle.png" alt="About" /> About Rama
