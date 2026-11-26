@@ -91,14 +91,6 @@
 
 ---
 
-## <img src="https://img.icons8.com/ios-filled/16/111111/quote-right.png" alt="Quote" /> Quote
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=vertical&theme=radical" alt="Random Dev Quote" />
-</p>
-
----
-
 ## <img src="https://img.icons8.com/ios-filled/16/111111/heart-with-arrow.png" alt="Support" /> Support My Work
 
 If my work has helped you, you can support it here:
