@@ -47,6 +47,8 @@
 
 [**AMD ROCm Certified Associate**](https://www.credly.com/badges/0c4d9171-34e4-429c-b120-4ce8bedff469/public_url), issued by AMD
 
+[**CS50: Computer Science for Python Programming** (Professional Certificate)](https://credentials.edx.org/credentials/e2caeb99fbd949098ffe982258f2e0b1/), HarvardX on edX, July 2024
+
 ---
 
 ## <img src="https://img.icons8.com/ios-filled/16/111111/share-2.png" alt="Connect" /> Find Me
