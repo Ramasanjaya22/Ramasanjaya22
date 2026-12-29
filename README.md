@@ -49,6 +49,8 @@
 
 [**CS50x: CS50's Introduction to Computer Science** (Verified Certificate)](https://courses.edx.org/certificates/eecd1200006a4b79a06dd11f27f20843), HarvardX on edX, July 2024
 
+[**CS50P: CS50's Introduction to Programming with Python** (Verified Certificate)](https://courses.edx.org/certificates/fca1b63778be4f9f8d4f1d2355165278), HarvardX on edX, June 2024
+
 [**CS50: Computer Science for Python Programming** (Professional Certificate)](https://credentials.edx.org/credentials/e2caeb99fbd949098ffe982258f2e0b1/), HarvardX on edX, July 2024
 
 ---
