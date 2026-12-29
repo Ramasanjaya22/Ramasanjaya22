@@ -55,14 +55,8 @@
   <a href="https://ramasanjaya22.github.io" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://instagram.com/ramaas_8" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://linkedin.com/in/ramasanjaya22" target="_blank">
+  <a href="https://linkedin.com/in/rama-sanjaya22" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://medium.com/@ramasanjaya3302" target="_blank">
-    <img src="https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white" alt="Medium" />
   </a>
   <a href="https://youtube.com/@ramasanjaya22" target="_blank">
     <img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" />
