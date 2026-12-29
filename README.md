@@ -37,6 +37,18 @@
 
 ---
 
+## <img src="https://img.icons8.com/ios-filled/16/111111/certificate.png" alt="Certifications" /> Certifications
+
+<p align="left">
+  <a href="https://www.credly.com/badges/0c4d9171-34e4-429c-b120-4ce8bedff469/public_url">
+    <img src="https://images.credly.com/size/340x340/images/cc8d77e0-0fb9-4c29-b326-2cb9776bfd4c/blob" width="120" alt="AMD ROCm Certified Associate" />
+  </a>
+</p>
+
+[**AMD ROCm Certified Associate**](https://www.credly.com/badges/0c4d9171-34e4-429c-b120-4ce8bedff469/public_url), issued by AMD
+
+---
+
 ## <img src="https://img.icons8.com/ios-filled/16/111111/share-2.png" alt="Connect" /> Find Me
 
 <p align="left">
