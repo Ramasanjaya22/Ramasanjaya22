@@ -53,8 +53,6 @@
 
 [**CS50: Computer Science for Python Programming** (Professional Certificate)](https://credentials.edx.org/credentials/e2caeb99fbd949098ffe982258f2e0b1/), HarvardX on edX, July 2024
 
-**Additional coursework** (audited, no certificate): [Data Structures and Algorithm Design Part I](https://courses.edx.org/courses/course-v1:TsinghuaX+30240184.1x+1T2023/about), TsinghuaX on edX
-
 ---
 
 ## <img src="https://img.icons8.com/ios-filled/16/111111/share-2.png" alt="Connect" /> Find Me
